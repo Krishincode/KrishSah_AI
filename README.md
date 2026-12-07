@@ -1,30 +1,44 @@
-# krish_AI
- 
+# AI Engineering — Learning Repository
 
- import os 
-from pathlib import Path
-from dotenv import load_dotenv
-from groq import Groq
+This repository contains my code, experiments, and learning progress while exploring AI Engineering through the **Padho with Pratyush** course.
+
+## 📚 Learning Goals
+
+- Understand Large Language Models (LLMs).
+- Learn how to work with LLM APIs.
+- Build practical AI applications using Python.
+- Explore prompt engineering and structured outputs.
+- Understand document processing and AI workflows.
+
+## 🛠️ Technologies
+
+- Python
+- Groq API
+- Pydantic
+- JSON
+- uv
+- Git & GitHub
+
+## 📁 Repository Structure
+
+The repository is organised into weekly learning modules.
+
+```text
+AI-Engineering/
+├── week1/
+├── week2/
+├── week3/
+└── README.md
+```
+
+*Folder structure is illustrative; update it according to the actual repository.*
+
+## 🎯 Purpose
+
+This is a learning repository where I practise concepts, explore code, and build hands-on projects while progressing through AI Engineering.
+
+## 📈 Progress
+
+Learning in progress — continuously adding code, experiments, and projects.
 
 
-load_dotenv()
-my_api_key = os.getenv("groq_api_key")
-
-if not my_api_key:
-    raise ValueError("u dont have api key bruhhh..")
-
-client = Groq(api_key=my_api_key)
-
-model = "llama-3.3-70b-versatile"
-role = "user"
-prompt = "do u know batman movie?"
-message={
-    "role":role,
-    "prompt":prompt
-
-}
-
-messages = [message]
-
-response = client.chat.completion.create(model=model, messages=messages)
-print(response)
